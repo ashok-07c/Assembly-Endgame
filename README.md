@@ -1,16 +1,117 @@
-# React + Vite
+# 🎮 Assembly Endgame
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Assembly Endgame is an interactive word-guessing game inspired by Hangman, built using React.js. The objective is to guess the hidden programming-related word before running out of attempts. Each incorrect guess eliminates a programming language, making every decision count.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Interactive word-guessing gameplay
+* On-screen keyboard for letter selection
+* Dynamic game state updates
+* Win and lose conditions
+* Programming language elimination system
+* Random word generation
+* Responsive and modern UI
+* New Game functionality
+* Visual feedback for correct and incorrect guesses
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* Vite
 
-## Expanding the ESLint configuration
+## 🎯 How to Play
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. A random word is selected at the start of the game.
+2. Click letters from the on-screen keyboard to make guesses.
+3. Correct guesses reveal letters in the hidden word.
+4. Incorrect guesses eliminate programming languages.
+5. Win by revealing the entire word.
+6. Lose if you exhaust all available attempts.
+7. Start a new game and try again.
+
+## 📚 Concepts Practiced
+
+* React Components
+* State Management with Hooks
+* Conditional Rendering
+* Event Handling
+* Dynamic UI Updates
+* Array Manipulation
+* Responsive Design
+* Component-Based Architecture
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/
+├── App.jsx
+├── index.css
+├── utils.js
+├── words.js
+├── languages.js
+└── main.jsx
+```
+
+## ⚙️ Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/ashok-07c/Assembly-Endgame.git
+```
+
+### Navigate to the project folder
+
+```bash
+cd Assembly-Endgame
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+## 🎮 Game Mechanics
+
+* Random programming-related words
+* Limited number of incorrect guesses
+* Language elimination after wrong answers
+* Real-time game status updates
+* New game reset functionality
+
+## 🔥 Learning Outcomes
+
+This project helped strengthen my understanding of:
+
+* React Hooks
+* State-driven UI development
+* Conditional rendering techniques
+* User interaction handling
+* Building complete React applications
+* Managing game logic efficiently
+
+## 🚀 Future Enhancements
+
+* Score tracking
+* Difficulty levels
+* Timer mode
+* Leaderboard system
+* Sound effects
+* Additional word categories
+
+## 👨‍💻 Author
+
+**Ashok Cherukuri**
+
+Built as part of my React learning journey to gain hands-on experience with state management, game logic implementation, and modern frontend development.
